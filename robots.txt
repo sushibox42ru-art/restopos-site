@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://sushibox42ru-art.github.io/restopos-site/sitemap.xml
